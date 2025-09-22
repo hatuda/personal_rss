@@ -1,5 +1,8 @@
 # IntelliJ
 .idea/
 
+# 実際に出力されたニュースファイル
+news
+
 # その他
 tmp
