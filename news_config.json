@@ -2,15 +2,15 @@
   "topics": [
     {
       "name": "technology",
-      "count": 5
+      "count": 2
     },
     {
       "name": "business",
-      "count": 3
+      "count": 2
     },
     {
       "name": "entertainment",
-      "count": 4
+      "count": 3
     }
   ],
   "language": "jp",

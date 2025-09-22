@@ -1,8 +1,9 @@
 # IntelliJ
 .idea/
 
-# 実際に出力されたニュースファイル
+# ニュース関連ファイル
 news
+.playwright-mcp
 
 # その他
 tmp
